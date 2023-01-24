@@ -1,0 +1,19 @@
+`<p><span style="color: #000000;">How does <strong>purchase order program</strong> work? This form of financing will aid businesses to increase sales volume without having to come out of pocket to pay for cost of supplies needed to fill orders to customers. How would you like to sell and deliver new orders without having to come out of pocket? Purchase order financing can help. How would you like to order containers from overseas and not have to tie up precious working capital? Purchase order financing can help.</span></p>
+<p>&nbsp;</p>
+<p>As a business owner, there is no worse feeling in the world than turning down a huge order due to the lack of capital or financing.</p>
+<p></p>
+<p><a href="https://justpaste.it/img/0278b08fca9cdcd6601aef799d37fd36.jpg"><img src="https://justpaste.it/img/small/0278b08fca9cdcd6601aef799d37fd36.jpg" border="0" alt="6.jpg" width="500" height="500" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+<p>&nbsp;</p>
+<p>First let's assume you're a start up getting your first <span style="color: #ba372a;"><a href="https://www.purchaserequisition.net/purchase-requisition/purchase-order.html" style="color: #ba372a;"><strong>online purchase order system</strong></a></span>. You're thinking this customer and/or contract that will put my business on the map. It has finally happened, I'm getting my first big break, all that hard work is paying off. The thought of increased sales, money improve operations and profits to expand. Then reality sets in. How am I going to pay my vendor(s) for the supplies needed to fill the order? You realize some vendors will require half down, or may not extend the necessary credit.</p>
+<p>&nbsp;</p>
+<p>Second, you're business is established and has a decent cash flow and a good banking relationship, however your existing credit line will not support such a large order.</p>
+<p>&nbsp;</p>
+<p><span style="color: #000000;">In both cases, the fact is you don't have the money to fill this new order, and since you're a new business the banks will not help, but the last thing you want to do is refuse the order. Your thinking there has to be another option. Well there is good news, <strong>purchase order generator app</strong> will step in and fund this type of transaction.</span></p>
+<p>&nbsp;</p>
+<p>As with all types of funding, there will be an application process. P.O. funding companies will issue a letter of credit to your supplier, which will guarantee payment to your vendor. Now with this added <strong>purchase order management software</strong> will produce the merchandise needed to fill the new order, and as a result your company can grow without having to go to the bank.</p>
+<p></p>
+<p><a href="https://justpaste.it/img/485b93a3643365bb2cabd3f18e9eacf9.jpg"><img src="https://justpaste.it/img/small/485b93a3643365bb2cabd3f18e9eacf9.jpg" border="0" alt="9.jpg" width="500" height="500" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+<p>&nbsp;</p>
+<p>This new found source of working capital does not come without restrictions. When using Purchase Order Financing your company will not receive any extra money for operating costs. Due to variables within different industries, as a rule of thumb <span style="color: #ba372a;"><a href="https://www.purchaserequisition.net/purchase-requisition/purchase-order.html" style="color: #ba372a;"><strong>purchase order tracking system excel</strong></a></span> companies will advance somewhere between 50 and 70 percent of your expected invoice amount. The cost for this type of funding will usually cost between 3 to 4 percent.</p>
+<p>&nbsp;</p>
+<p>You may be thinking this is an expensive form of financing, however for business just starting out or businesses looking to take the next step, this may be the answer. Your business can now accept larger orders, build a stronger reputation within your industry, and grow your business.</p>`
